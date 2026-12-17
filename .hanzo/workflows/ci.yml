@@ -19,7 +19,7 @@ env:
 jobs:
   c:
     name: C library
-    runs-on: [hanzo-build-linux-amd64]
+    runs-on: [linux-amd64]
     env:
       CFLAGS: -g -Werror -Wall -Wextra -Wshadow -Wpedantic -Werror=incompatible-pointer-types
     steps:
@@ -54,7 +54,7 @@ jobs:
 
   rust:
     name: CLI and tests
-    runs-on: [hanzo-build-linux-amd64]
+    runs-on: [linux-amd64]
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
